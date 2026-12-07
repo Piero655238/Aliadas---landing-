@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a1d96">
+  <meta name="description" content="Descubre Aliadas, el prototipo para cotizar, agendar y seguir la limpieza de tu hogar en Trujillo.">
+  <title>Aliadas | Limpieza del hogar en Trujillo</title>
+  <link rel="icon" href="assets/aliadas.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Figtree:wght@400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 5 5L19 8"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-tag" viewBox="0 0 24 24"><path d="m21 12-9 9-9-9V4h8l10 8Z"/><circle cx="7.5" cy="8" r="1"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5 9v11h14V9M10 20v-6h4v6"/></symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="M10 2c.8 5 2.2 6.5 7 7-4.8.6-6.2 2-7 7-.7-5-2.1-6.4-7-7 4.9-.5 6.3-2 7-7ZM18 13c.5 2.8 1.2 3.5 4 4-2.8.5-3.5 1.2-4 4-.5-2.8-1.2-3.5-4-4 2.8-.5 3.5-1.2 4-4Z"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4"/></symbol>
+  </svg>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Aliadas, inicio"><img src="assets/aliadas.png" alt="" width="103" height="71"></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <a class="button button-small button-primary" href="https://draw-audio-85331870.figma.site/">Probar la app</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero shell" id="inicio" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow location"><svg class="icon"><use href="#icon-pin"/></svg> Trujillo, Perú</p>
+        <h1 id="titulo">Tu hogar limpio.<br><span>En buenas manos.</span></h1>
+        <p class="hero-lead">Encuentra profesionales de limpieza verificadas para tu hogar. Elige el servicio, conoce el precio y agenda desde tu celular.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://draw-audio-85331870.figma.site/">Probar la app</a>
+          <a class="button button-outline" href="#como-funciona">Cómo funciona</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <div class="hero-canvas">
+          <div class="house-outline" aria-hidden="true"></div>
+          <span class="shine shine-pink" aria-hidden="true"></span>
+          <span class="shine shine-yellow" aria-hidden="true"></span>
+          <img class="team-photo" src="assets/equipo-aliadas.webp" alt="Tres Aliadas con el uniforme morado de la app y guantes rosados" width="631" height="516" fetchpriority="high">
+        </div>
+        <figcaption class="hero-caption">Imagen del prototipo de Aliadas</figcaption>
+      </figure>
+    </section>
+
+    <section class="benefits shell" aria-label="Ventajas de Aliadas">
+      <div class="benefit"><span class="tile tile-yellow"><svg class="icon"><use href="#icon-tag"/></svg></span><div><h2>Precio fijo</h2><p>Ves el total antes de confirmar.</p></div></div>
+      <div class="benefit"><span class="tile tile-lilac"><svg class="icon"><use href="#icon-shield"/></svg></span><div><h2>Perfiles verificados</h2><p>Conoce a tu Aliada asignada.</p></div></div>
+      <div class="benefit"><span class="tile tile-pink"><svg class="icon"><use href="#icon-clock"/></svg></span><div><h2>Seguimiento del servicio</h2><p>Consulta el avance desde tu celular.</p></div></div>
+    </section>
+
+    <section class="section shell" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Servicios de limpieza</p>
+        <h2 id="servicios-titulo">¿Qué necesita tu hogar?</h2>
+        <p>Elige entre una limpieza de rutina, una más a fondo o un ambiente específico.</p>
+      </div>
+      <div class="services">
+        <article class="service service-normal">
+          <span class="service-icon"><svg class="icon"><use href="#icon-home"/></svg></span>
+          <h3>Limpieza normal</h3>
+          <p>Para el mantenimiento habitual. Incluye pisos, superficies y los ambientes de tu hogar.</p>
+        </article>
+        <article class="service service-deep">
+          <span class="service-icon"><svg class="icon"><use href="#icon-sparkle"/></svg></span>
+          <h3>Limpieza profunda</h3>
+          <p>Para limpiar a fondo. Dedica más atención a rincones, zócalos y zonas debajo de los muebles.</p>
+        </article>
+        <article class="service service-specific">
+          <span class="service-icon"><svg class="icon"><use href="#icon-target"/></svg></span>
+          <h3>Limpieza específica</h3>
+          <p>Para cuando solo necesitas ayuda con la cocina, los baños o las ventanas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="walkthrough" id="como-funciona" aria-labelledby="pasos-titulo">
+      <div class="shell walkthrough-inner">
+        <div class="walkthrough-copy">
+          <p class="eyebrow">Así funciona Aliadas</p>
+          <h2 id="pasos-titulo">De la cotización a la limpieza.</h2>
+          <p class="walkthrough-intro">Explora las pantallas de la app y descubre qué puedes hacer en cada paso.</p>
+          <div class="steps" aria-label="Pantallas de Aliadas">
+            <div class="step">
+              <button class="step-button" type="button" data-screen="tipo" aria-expanded="true" aria-controls="detalle-tipo">
+                <span class="step-icon"><svg class="icon"><use href="#icon-home"/></svg></span>
+                <span>Elige y cotiza</span><span class="step-indicator" aria-hidden="true"></span>
+              </button>
+              <p class="step-detail" id="detalle-tipo">Indica cómo es tu hogar, selecciona el tipo de limpieza y revisa el precio antes de continuar.</p>
+            </div>
+            <div class="step">
+              <button class="step-button" type="button" data-screen="agenda" aria-expanded="false" aria-controls="detalle-agenda">
+                <span class="step-icon"><svg class="icon"><use href="#icon-calendar"/></svg></span>
+                <span>Agenda tu limpieza</span><span class="step-indicator" aria-hidden="true"></span>
+              </button>
+              <p class="step-detail" id="detalle-agenda" hidden>Escoge el día y la hora. Puedes programar una visita o varias fechas y ver a la Aliada asignada.</p>
+            </div>
+            <div class="step">
+              <button class="step-button" type="button" data-screen="seguimiento" aria-expanded="false" aria-controls="detalle-seguimiento">
+                <span class="step-icon"><svg class="icon"><use href="#icon-clock"/></svg></span>
+                <span>Sigue el servicio</span><span class="step-indicator" aria-hidden="true"></span>
+              </button>
+              <p class="step-detail" id="detalle-seguimiento" hidden>Consulta si tu Aliada está en camino o ya llegó. Al finalizar podrás calificar el servicio.</p>
+            </div>
+          </div>
+        </div>
+        <figure class="app-visual">
+          <div class="app-stage">
+            <span class="shine app-shine" aria-hidden="true"></span>
+            <div class="phone">
+              <div class="phone-top"><span></span><img src="assets/aliadas.png" alt="" width="48" height="34"></div>
+              <div class="phone-screen">
+                <img id="screen-tipo" src="assets/tipo.webp" alt="Pantalla de Aliadas con las opciones de limpieza normal y profunda y una cotización de ejemplo" width="279" height="435" loading="lazy">
+                <img id="screen-agenda" src="assets/agenda.webp" alt="Pantalla de Aliadas con un calendario para elegir la fecha de la limpieza" width="281" height="455" loading="lazy" hidden>
+                <img id="screen-seguimiento" src="assets/seguimiento.webp" alt="Pantalla de Aliadas con el estado de la limpieza y el perfil de la Aliada asignada" width="289" height="453" loading="lazy" hidden>
+              </div>
+              <div class="phone-bottom" aria-hidden="true"></div>
+            </div>
+          </div>
+          <figcaption id="screen-caption" aria-live="polite">Cotización en el prototipo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section faq shell" id="preguntas" aria-labelledby="preguntas-titulo">
+      <div>
+        <p class="eyebrow">Preguntas frecuentes</p>
+        <h2 id="preguntas-titulo">Antes de agendar.</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>¿Cómo se calcula el precio?</summary><p>La app toma en cuenta tu tipo de hogar, los ambientes elegidos y el servicio. Puedes revisar el total antes de confirmar la reserva.</p></details>
+        <details><summary>¿Quién pone los materiales?</summary><p>Puedes usar tus propios productos o pedir que la Aliada lleve los suyos. La app incorpora ese costo en la cotización.</p></details>
+        <details><summary>¿Dónde está pensado el servicio?</summary><p>Aliadas se diseñó para hogares de Trujillo, Perú. En el prototipo puedes explorar el recorrido de reserva.</p></details>
+        <details><summary>¿Se hace un cobro real al probar la app?</summary><p>El pago del prototipo es simulado. Puedes recorrer la cotización, la reserva y el seguimiento como parte de la demo.</p></details>
+      </div>
+    </section>
+
+    <section class="closing shell" aria-labelledby="cierre-titulo">
+      <div class="closing-inner">
+        <div class="closing-copy">
+          <h2 id="cierre-titulo">Encuentra a tu Aliada.</h2>
+          <p>Prueba cómo se cotiza y se agenda una limpieza para tu hogar.</p>
+        </div>
+        <a class="button button-yellow" href="https://draw-audio-85331870.figma.site/">Abrir el prototipo</a>
+        <span class="shine closing-shine" aria-hidden="true"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a class="brand" href="#inicio" aria-label="Aliadas, volver al inicio"><img src="assets/aliadas.png" alt="" width="103" height="71"></a>
+    <p>Aliadas · Trujillo, Perú</p>
+    <a href="https://draw-audio-85331870.figma.site/">Prototipo de Aliadas</a>
+  </footer>
+</body>
+</html>
